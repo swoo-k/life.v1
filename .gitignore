@@ -1,0 +1,17 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+*.icloud
+
+# Obsidian internal files
+# workspace.json은 창 크기, 열린 파일 등 개인화된 설정이라 반드시 제외해야 합니다.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/appearance.json
+
+# 커뮤니티 플러그인 중 로컬 상태를 저장하는 파일들
+.obsidian/plugins/obsidian-git/data.json
+
+# 내보내기 및 임시 파일
+.trash/
