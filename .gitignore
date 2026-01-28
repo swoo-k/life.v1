@@ -1,0 +1,14 @@
+# Obsidian workspace files (user-specific)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/hotkeys.json
+.obsidian/graph.json
+.obsidian/plugins/
+.obsidian/community-plugins.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Trash
+.trash/

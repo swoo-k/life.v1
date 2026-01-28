@@ -1,0 +1,10 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "Assets",
+  "showFrontmatter": true,
+  "livePreview": true,
+  "strictLineBreaks": false,
+  "spellcheck": true,
+  "showLineNumber": true
+}
